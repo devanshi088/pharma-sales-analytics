@@ -1,0 +1,85 @@
+sku_code,brand,strength,molecule,therapy_area,company_code,base_price_inr,launch_date,chronic_flag
+AV-ATR-10,Atorv-AV,10 mg,Atorvastatin,Cardiac,AV,98.0,2015-01-01,1
+AV-ATR-20,Atorv-AV,20 mg,Atorvastatin,Cardiac,AV,165.0,2015-01-01,1
+AV-ATR-40,Atorv-AV,40 mg,Atorvastatin,Cardiac,AV,255.0,2015-01-01,1
+KL-ATR-10,Atorv-KL,10 mg,Atorvastatin,Cardiac,KL,93.1,2015-01-01,1
+OR-ATR-10,Atorv-OR,10 mg,Atorvastatin,Cardiac,OR,88.2,2015-01-01,1
+TL-ATR-10,Atorv-TL,10 mg,Atorvastatin,Cardiac,TL,83.3,2015-01-01,1
+AV-RSV-10,Rosuv-AV,10 mg,Rosuvastatin,Cardiac,AV,185.0,2015-01-01,1
+AV-RSV-20,Rosuv-AV,20 mg,Rosuvastatin,Cardiac,AV,290.0,2015-01-01,1
+KL-RSV-10,Rosuv-KL,10 mg,Rosuvastatin,Cardiac,KL,175.75,2015-01-01,1
+OR-RSV-10,Rosuv-OR,10 mg,Rosuvastatin,Cardiac,OR,166.5,2015-01-01,1
+TL-RSV-10,Rosuv-TL,10 mg,Rosuvastatin,Cardiac,TL,157.25,2015-01-01,1
+AV-TLM-40,Telmi-AV,40 mg,Telmisartan,Cardiac,AV,120.0,2015-01-01,1
+AV-TLM-80,Telmi-AV,80 mg,Telmisartan,Cardiac,AV,195.0,2015-01-01,1
+KL-TLM-40,Telmi-KL,40 mg,Telmisartan,Cardiac,KL,114.0,2015-01-01,1
+OR-TLM-40,Telmi-OR,40 mg,Telmisartan,Cardiac,OR,108.0,2015-01-01,1
+TL-TLM-40,Telmi-TL,40 mg,Telmisartan,Cardiac,TL,102.0,2015-01-01,1
+AV-AML-5,Amlod-AV,5 mg,Amlodipine,Cardiac,AV,42.0,2015-01-01,1
+KL-AML-5,Amlod-KL,5 mg,Amlodipine,Cardiac,KL,39.9,2015-01-01,1
+OR-AML-5,Amlod-OR,5 mg,Amlodipine,Cardiac,OR,37.8,2015-01-01,1
+TL-AML-5,Amlod-TL,5 mg,Amlodipine,Cardiac,TL,35.7,2015-01-01,1
+AV-MET-500,Metfo-AV,500 mg SR,Metformin,Anti-diabetic,AV,38.0,2015-01-01,1
+AV-MET-1000,Metfo-AV,1000 mg SR,Metformin,Anti-diabetic,AV,62.0,2015-01-01,1
+KL-MET-500,Metfo-KL,500 mg SR,Metformin,Anti-diabetic,KL,36.1,2015-01-01,1
+OR-MET-500,Metfo-OR,500 mg SR,Metformin,Anti-diabetic,OR,34.2,2015-01-01,1
+TL-MET-500,Metfo-TL,500 mg SR,Metformin,Anti-diabetic,TL,32.3,2015-01-01,1
+AV-GLM-1,Glime-AV,1 mg,Glimepiride,Anti-diabetic,AV,55.0,2015-01-01,1
+AV-GLM-2,Glime-AV,2 mg,Glimepiride,Anti-diabetic,AV,88.0,2015-01-01,1
+KL-GLM-1,Glime-KL,1 mg,Glimepiride,Anti-diabetic,KL,52.25,2015-01-01,1
+OR-GLM-1,Glime-OR,1 mg,Glimepiride,Anti-diabetic,OR,49.5,2015-01-01,1
+TL-GLM-1,Glime-TL,1 mg,Glimepiride,Anti-diabetic,TL,46.75,2015-01-01,1
+AV-STG-50,Sitag-AV,50 mg,Sitagliptin,Anti-diabetic,AV,145.0,2015-01-01,1
+AV-STG-100,Sitag-AV,100 mg,Sitagliptin,Anti-diabetic,AV,230.0,2015-01-01,1
+KL-STG-50,Sitag-KL,50 mg,Sitagliptin,Anti-diabetic,KL,137.75,2015-01-01,1
+OR-STG-50,Sitag-OR,50 mg,Sitagliptin,Anti-diabetic,OR,130.5,2015-01-01,1
+TL-STG-50,Sitag-TL,50 mg,Sitagliptin,Anti-diabetic,TL,123.25,2015-01-01,1
+AV-DPG-10,Dapag-AV,10 mg,Dapagliflozin,Anti-diabetic,AV,210.0,2015-01-01,1
+KL-DPG-10,Dapag-KL,10 mg,Dapagliflozin,Anti-diabetic,KL,199.5,2015-01-01,1
+OR-DPG-10,Dapag-OR,10 mg,Dapagliflozin,Anti-diabetic,OR,189.0,2015-01-01,1
+TL-DPG-10,Dapag-TL,10 mg,Dapagliflozin,Anti-diabetic,TL,178.5,2015-01-01,1
+AV-AMC-625,Amoxi-AV,625 mg,Amoxicillin + Clavulanate,Anti-infective,AV,205.0,2015-01-01,0
+KL-AMC-625,Amoxi-KL,625 mg,Amoxicillin + Clavulanate,Anti-infective,KL,194.75,2015-01-01,0
+OR-AMC-625,Amoxi-OR,625 mg,Amoxicillin + Clavulanate,Anti-infective,OR,184.5,2015-01-01,0
+TL-AMC-625,Amoxi-TL,625 mg,Amoxicillin + Clavulanate,Anti-infective,TL,174.25,2015-01-01,0
+AV-AZI-500,Azith-AV,500 mg,Azithromycin,Anti-infective,AV,118.0,2015-01-01,0
+KL-AZI-500,Azith-KL,500 mg,Azithromycin,Anti-infective,KL,112.1,2015-01-01,0
+OR-AZI-500,Azith-OR,500 mg,Azithromycin,Anti-infective,OR,106.2,2015-01-01,0
+TL-AZI-500,Azith-TL,500 mg,Azithromycin,Anti-infective,TL,100.3,2015-01-01,0
+AV-CFX-200,Cefix-AV,200 mg,Cefixime,Anti-infective,AV,109.0,2015-01-01,0
+KL-CFX-200,Cefix-KL,200 mg,Cefixime,Anti-infective,KL,103.55,2015-01-01,0
+OR-CFX-200,Cefix-OR,200 mg,Cefixime,Anti-infective,OR,98.1,2015-01-01,0
+TL-CFX-200,Cefix-TL,200 mg,Cefixime,Anti-infective,TL,92.65,2015-01-01,0
+AV-PAN-40,Panto-AV,40 mg,Pantoprazole,Gastro,AV,135.0,2015-01-01,0
+KL-PAN-40,Panto-KL,40 mg,Pantoprazole,Gastro,KL,128.25,2015-01-01,0
+OR-PAN-40,Panto-OR,40 mg,Pantoprazole,Gastro,OR,121.5,2015-01-01,0
+TL-PAN-40,Panto-TL,40 mg,Pantoprazole,Gastro,TL,114.75,2015-01-01,0
+AV-RAB-20,Rabep-AV,20 mg,Rabeprazole,Gastro,AV,128.0,2015-01-01,0
+KL-RAB-20,Rabep-KL,20 mg,Rabeprazole,Gastro,KL,121.6,2015-01-01,0
+OR-RAB-20,Rabep-OR,20 mg,Rabeprazole,Gastro,OR,115.2,2015-01-01,0
+TL-RAB-20,Rabep-TL,20 mg,Rabeprazole,Gastro,TL,108.8,2015-01-01,0
+AV-OND-4,Ondan-AV,4 mg,Ondansetron,Gastro,AV,52.0,2015-01-01,0
+KL-OND-4,Ondan-KL,4 mg,Ondansetron,Gastro,KL,49.4,2015-01-01,0
+OR-OND-4,Ondan-OR,4 mg,Ondansetron,Gastro,OR,46.8,2015-01-01,0
+TL-OND-4,Ondan-TL,4 mg,Ondansetron,Gastro,TL,44.2,2015-01-01,0
+AV-MNT-10,Monte-AV,10 mg,Montelukast,Respiratory,AV,175.0,2015-01-01,0
+KL-MNT-10,Monte-KL,10 mg,Montelukast,Respiratory,KL,166.25,2015-01-01,0
+OR-MNT-10,Monte-OR,10 mg,Montelukast,Respiratory,OR,157.5,2015-01-01,0
+TL-MNT-10,Monte-TL,10 mg,Montelukast,Respiratory,TL,148.75,2015-01-01,0
+AV-LVC-5,Levoc-AV,5 mg,Levocetirizine,Respiratory,AV,48.0,2015-01-01,0
+KL-LVC-5,Levoc-KL,5 mg,Levocetirizine,Respiratory,KL,45.6,2015-01-01,0
+OR-LVC-5,Levoc-OR,5 mg,Levocetirizine,Respiratory,OR,43.2,2015-01-01,0
+TL-LVC-5,Levoc-TL,5 mg,Levocetirizine,Respiratory,TL,40.8,2015-01-01,0
+AV-PCM-650,Parac-AV,650 mg,Paracetamol,Pain,AV,30.0,2015-01-01,0
+KL-PCM-650,Parac-KL,650 mg,Paracetamol,Pain,KL,28.5,2015-01-01,0
+OR-PCM-650,Parac-OR,650 mg,Paracetamol,Pain,OR,27.0,2015-01-01,0
+TL-PCM-650,Parac-TL,650 mg,Paracetamol,Pain,TL,25.5,2015-01-01,0
+AV-ACP-100-325,Acecl-AV,100/325 mg,Aceclofenac + Paracetamol,Pain,AV,68.0,2015-01-01,0
+KL-ACP-100-325,Acecl-KL,100/325 mg,Aceclofenac + Paracetamol,Pain,KL,64.6,2015-01-01,0
+OR-ACP-100-325,Acecl-OR,100/325 mg,Aceclofenac + Paracetamol,Pain,OR,61.2,2015-01-01,0
+TL-ACP-100-325,Acecl-TL,100/325 mg,Aceclofenac + Paracetamol,Pain,TL,57.8,2015-01-01,0
+AV-DCL-50,Diclo-AV,50 mg,Diclofenac,Pain,AV,26.0,2015-01-01,0
+KL-DCL-50,Diclo-KL,50 mg,Diclofenac,Pain,KL,24.7,2015-01-01,0
+OR-DCL-50,Diclo-OR,50 mg,Diclofenac,Pain,OR,23.4,2015-01-01,0
+TL-DCL-50,Diclo-TL,50 mg,Diclofenac,Pain,TL,22.1,2015-01-01,0
+ZG-ATR-10,Atorv-ZG,10 mg,Atorvastatin,Cardiac,ZG,68.6,2024-07-01,1

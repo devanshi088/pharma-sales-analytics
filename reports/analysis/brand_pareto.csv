@@ -1,0 +1,20 @@
+brand,molecule,therapy_area,revenue_cr,revenue_rank,cumulative_share_pct
+Rosuv-AV,Rosuvastatin,Cardiac,27.47,1,14.3
+Panto-AV,Pantoprazole,Gastro,24.91,2,27.2
+Amoxi-AV,Amoxicillin + Clavulanate,Anti-infective,24.57,3,40.0
+Telmi-AV,Telmisartan,Cardiac,20.96,4,50.8
+Atorv-AV,Atorvastatin,Cardiac,18.54,5,60.5
+Monte-AV,Montelukast,Respiratory,16.98,6,69.3
+Sitag-AV,Sitagliptin,Anti-diabetic,9.08,7,74.0
+Parac-AV,Paracetamol,Pain,7.88,8,78.1
+Rabep-AV,Rabeprazole,Gastro,7.05,9,81.8
+Metfo-AV,Metformin,Anti-diabetic,6.77,10,85.3
+Azith-AV,Azithromycin,Anti-infective,5.61,11,88.2
+Acecl-AV,Aceclofenac + Paracetamol,Pain,4.9,12,90.7
+Dapag-AV,Dapagliflozin,Anti-diabetic,4.69,13,93.2
+Cefix-AV,Cefixime,Anti-infective,3.67,14,95.1
+Ondan-AV,Ondansetron,Gastro,2.63,15,96.4
+Glime-AV,Glimepiride,Anti-diabetic,2.3,16,97.6
+Amlod-AV,Amlodipine,Cardiac,2.25,17,98.8
+Levoc-AV,Levocetirizine,Respiratory,1.49,18,99.6
+Diclo-AV,Diclofenac,Pain,0.8,19,100.0

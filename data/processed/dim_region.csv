@@ -1,0 +1,21 @@
+region_key,zone,state,hq
+1,North,Delhi,Delhi
+2,North,Uttar Pradesh,Lucknow
+3,North,Uttar Pradesh,Kanpur
+4,North,Rajasthan,Jaipur
+5,North,Punjab,Ludhiana
+6,West,Maharashtra,Mumbai
+7,West,Maharashtra,Pune
+8,West,Maharashtra,Nagpur
+9,West,Gujarat,Ahmedabad
+10,West,Madhya Pradesh,Indore
+11,South,Karnataka,Bengaluru
+12,South,Tamil Nadu,Chennai
+13,South,Tamil Nadu,Coimbatore
+14,South,Telangana,Hyderabad
+15,South,Kerala,Kochi
+16,East,West Bengal,Kolkata
+17,East,Odisha,Bhubaneswar
+18,East,Bihar,Patna
+19,East,Assam,Guwahati
+20,East,Jharkhand,Ranchi

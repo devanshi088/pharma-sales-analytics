@@ -1,0 +1,7 @@
+therapy_area,sarima_model,mape_seasonal_naive,mape_sarima,chosen_model
+Anti-diabetic,"SARIMA(1,1,0)(0,1,0)[12]",19.97,2.6,SARIMA
+Anti-infective,"SARIMA(1,1,0)(0,1,0)[12]",3.61,2.23,SARIMA
+Cardiac,"SARIMA(0,1,1)(0,1,1)[12]",6.61,1.54,SARIMA
+Gastro,"SARIMA(1,1,0)(0,1,0)[12]",4.59,4.96,Seasonal naive
+Pain,"SARIMA(1,1,0)(0,1,0)[12]",4.83,4.64,SARIMA
+Respiratory,"SARIMA(0,1,1)(0,1,1)[12]",15.84,7.49,SARIMA

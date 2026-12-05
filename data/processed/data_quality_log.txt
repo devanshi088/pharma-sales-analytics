@@ -1,0 +1,14 @@
+raw sales rows: 18,814
+HQ names standardised: 186 rows
+exact duplicates removed: 94
+negative units set to missing: 12
+missing units before fill: 161
+units interpolated: 161; revenue rebuilt from price: 161
+clean sales rows: 18,720
+own rows where audit units != cleaned sales units (imputed rows): 160 of 18,720
+loaded dim_date: 36 rows
+loaded dim_company: 5 rows
+loaded dim_region: 20 rows
+loaded dim_product: 84 rows
+loaded fact_sales: 18,720 rows
+loaded fact_market: 59,850 rows

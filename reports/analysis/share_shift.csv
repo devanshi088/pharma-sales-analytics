@@ -1,0 +1,77 @@
+molecule,zone,share_py_pct,share_cy_pct,change_pp
+Atorvastatin,West,34.1,28.3,-5.8
+Amlodipine,North,16.4,15.3,-1.1
+Amlodipine,West,17.8,16.9,-1.0
+Amlodipine,East,19.2,18.3,-0.9
+Pantoprazole,North,43.7,42.9,-0.8
+Amlodipine,South,14.6,14.0,-0.6
+Paracetamol,North,42.0,41.6,-0.5
+Cefixime,West,17.1,16.7,-0.4
+Levocetirizine,North,15.1,14.8,-0.4
+Amoxicillin + Clavulanate,North,41.0,40.7,-0.3
+Atorvastatin,South,33.4,33.1,-0.3
+Pantoprazole,West,38.8,38.5,-0.3
+Paracetamol,East,37.2,36.9,-0.3
+Aceclofenac + Paracetamol,West,25.3,25.1,-0.2
+Cefixime,East,16.5,16.3,-0.2
+Cefixime,North,18.2,18.0,-0.2
+Diclofenac,East,19.2,19.0,-0.2
+Levocetirizine,East,18.1,18.0,-0.2
+Ondansetron,North,35.6,35.4,-0.2
+Paracetamol,West,38.6,38.4,-0.2
+Aceclofenac + Paracetamol,South,24.6,24.6,-0.1
+Cefixime,South,19.1,18.9,-0.1
+Dapagliflozin,West,13.5,13.4,-0.1
+Glimepiride,South,17.1,17.0,-0.1
+Ondansetron,South,25.4,25.3,-0.1
+Paracetamol,South,42.1,42.0,-0.1
+Rosuvastatin,East,29.6,29.5,-0.1
+Amoxicillin + Clavulanate,East,44.3,44.3,0.0
+Amoxicillin + Clavulanate,South,39.9,39.9,-0.0
+Amoxicillin + Clavulanate,West,35.2,35.2,-0.0
+Atorvastatin,North,29.7,29.8,0.0
+Azithromycin,North,19.0,19.0,0.0
+Dapagliflozin,South,3.4,3.4,0.0
+Diclofenac,West,16.3,16.3,0.0
+Glimepiride,East,13.5,13.6,0.0
+Glimepiride,North,13.0,13.1,0.0
+Glimepiride,West,14.2,14.3,0.0
+Levocetirizine,South,15.2,15.2,-0.0
+Telmisartan,East,34.9,34.9,0.0
+Telmisartan,West,26.8,26.8,0.0
+Atorvastatin,East,34.0,34.1,0.1
+Dapagliflozin,East,12.8,12.9,0.1
+Dapagliflozin,North,12.8,12.9,0.1
+Diclofenac,South,19.3,19.4,0.1
+Levocetirizine,West,15.3,15.4,0.1
+Pantoprazole,East,30.7,30.8,0.1
+Telmisartan,North,34.9,35.0,0.1
+Telmisartan,South,34.3,34.4,0.1
+Aceclofenac + Paracetamol,North,24.7,24.9,0.2
+Azithromycin,East,22.6,22.8,0.2
+Azithromycin,South,20.3,20.5,0.2
+Diclofenac,North,17.7,17.9,0.2
+Rosuvastatin,North,33.1,33.4,0.2
+Rosuvastatin,West,31.7,31.9,0.2
+Ondansetron,East,27.9,28.2,0.3
+Pantoprazole,South,46.1,46.4,0.3
+Aceclofenac + Paracetamol,East,27.1,27.5,0.4
+Ondansetron,West,28.3,28.7,0.4
+Rosuvastatin,South,36.0,36.3,0.4
+Azithromycin,West,21.0,21.4,0.5
+Rabeprazole,East,20.7,21.3,0.5
+Rabeprazole,West,18.8,19.5,0.7
+Montelukast,South,34.1,34.9,0.9
+Rabeprazole,North,21.3,22.2,0.9
+Rabeprazole,South,21.6,22.5,0.9
+Montelukast,East,41.1,42.3,1.3
+Montelukast,North,37.7,39.0,1.3
+Montelukast,West,40.2,41.4,1.3
+Sitagliptin,South,14.0,15.8,1.7
+Sitagliptin,North,16.7,18.6,2.0
+Sitagliptin,East,16.4,18.7,2.3
+Sitagliptin,West,18.1,20.4,2.3
+Metformin,East,19.6,23.8,4.3
+Metformin,North,22.4,26.8,4.4
+Metformin,South,23.5,27.9,4.4
+Metformin,West,23.3,27.8,4.5

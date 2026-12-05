@@ -1,0 +1,38 @@
+# Builds the pipeline and the monthly Excel report on GitHub's servers.
+# Runs automatically at 03:30 UTC (09:00 IST) on the 2nd of every month,
+# and on demand from the Actions tab ("Run workflow").
+name: Monthly performance report
+
+on:
+  schedule:
+    - cron: "30 3 2 * *"
+  workflow_dispatch:
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run the pipeline (data -> SQL -> forecast -> analysis -> report)
+        run: python run_all.py
+
+      - name: Upload the report and analysis outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: monthly-report-${{ github.run_number }}
+          path: |
+            reports/monthly/*.xlsx
+            reports/analysis/findings.md
+            reports/forecast/forecast_accuracy.csv
+            data/processed/data_quality_log.txt

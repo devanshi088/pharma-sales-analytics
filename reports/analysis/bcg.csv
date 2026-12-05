@@ -1,0 +1,20 @@
+molecule,therapy_area,market_units_cy,market_units_py,market_growth_pct,own_share_pct,relative_share,quadrant
+Atorvastatin,Cardiac,3569993,3433393,4.0,31.2,1.19,Cash cow
+Ondansetron,Gastro,1588020,1526872,4.0,29.3,1.03,Cash cow
+Pantoprazole,Gastro,4207420,4047880,3.9,40.2,1.48,Cash cow
+Paracetamol,Pain,6051987,5963304,1.5,39.9,1.6,Cash cow
+Amlodipine,Cardiac,3078302,2949428,4.4,16.0,0.45,Dog
+Glimepiride,Anti-diabetic,2075172,2012974,3.1,14.6,0.38,Dog
+Cefixime,Anti-infective,1757278,1712475,2.6,17.6,0.48,Dog
+Azithromycin,Anti-infective,2090887,2080668,0.5,20.9,0.64,Dog
+Diclofenac,Pain,1555040,1598147,-2.7,18.1,0.51,Dog
+Dapagliflozin,Anti-diabetic,1972585,1477039,33.5,10.4,0.24,Question mark
+Sitagliptin,Anti-diabetic,2421970,2117788,14.4,18.3,0.51,Question mark
+Levocetirizine,Respiratory,1817452,1629581,11.5,15.7,0.43,Question mark
+Rabeprazole,Gastro,2369489,2196573,7.9,21.3,0.59,Question mark
+Metformin,Anti-diabetic,5269087,4989469,5.6,26.8,0.86,Question mark
+Aceclofenac + Paracetamol,Pain,2607384,2485142,4.9,25.4,0.79,Question mark
+Montelukast,Respiratory,2272277,1997366,13.8,39.2,1.56,Star
+Rosuvastatin,Cardiac,3365938,2989672,12.6,33.0,1.2,Star
+Telmisartan,Cardiac,4036478,3644672,10.8,32.6,1.05,Star
+Amoxicillin + Clavulanate,Anti-infective,2768034,2643819,4.7,39.7,1.66,Star
